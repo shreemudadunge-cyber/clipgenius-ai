@@ -1,0 +1,30 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node & Frontend
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Media, Models, Local DB & Tunnels
+backend/models/
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+*.mp4
+*.wav
+*.mp3
+*.webm
+*.bin
+*.ass
+*.zip
+*.log
+PUBLIC_URL.txt
+tunnel.log
+.DS_Store

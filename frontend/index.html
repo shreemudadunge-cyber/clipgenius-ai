@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%238B5CF6'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClipGenius AI — AI Long Video to Viral Shorts Generator</title>
+    <!-- Tailwind CSS CDN for instant agency-grade styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              studio: {
+                950: '#06080F',
+                900: '#0B0F19',
+                850: '#111827',
+                800: '#1F2937',
+                700: '#374151',
+                accent: '#8B5CF6',
+                violet: '#7C3AED',
+                fuchsia: '#D946EF',
+                cyan: '#06B6D4',
+                amber: '#F59E0B',
+                emerald: '#10B981'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              mono: ['JetBrains Mono', 'Fira Code', 'monospace']
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+      
+      body {
+        background-color: #06080F;
+        color: #F3F4F6;
+        font-family: 'Inter', sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* Custom Studio Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0B0F19;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #374151;
+        border-radius: 9999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #8B5CF6;
+      }
+
+      /* Neon Glow utilities */
+      .glow-violet {
+        box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.4);
+      }
+      .glow-emerald {
+        box-shadow: 0 0 20px -5px rgba(16, 185, 129, 0.4);
+      }
+      .glow-card {
+        transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .glow-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 30px -10px rgba(139, 92, 246, 0.25);
+        border-color: rgba(139, 92, 246, 0.5);
+      }
+    </style>
+  </head>
+  <body class="bg-studio-950 text-slate-100 antialiased selection:bg-purple-500 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
