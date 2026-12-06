@@ -2,12 +2,13 @@ import subprocess
 import json
 import os
 import re
+import shutil
 from pathlib import Path
 from typing import Dict, Any, List, Optional
 
 BASE_DIR = Path(__file__).resolve().parent.parent.parent
-WHISPER_CLI = "/usr/bin/whisper-cli"
-MODEL_PATH = str(BASE_DIR / "models" / "ggml-tiny.bin")
+WHISPER_CLI = os.getenv("WHISPER_CLI") or shutil.which("whisper-cli") or "/usr/bin/whisper-cli"
+MODEL_PATH = os.getenv("WHISPER_MODEL_PATH") or str(BASE_DIR / "models" / "ggml-tiny.bin")
 
 def transcribe_audio(
     audio_wav_path: str,

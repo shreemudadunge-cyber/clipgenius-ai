@@ -1,15 +1,14 @@
 {
-  "name": "frontend",
+  "name": "clipgenius-ai-frontend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "ClipGenius AI React + Vite frontend",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "license": "MIT",
   "dependencies": {
     "@vitejs/plugin-react": "^4.3.3",
     "lucide-react": "^1.64.0",

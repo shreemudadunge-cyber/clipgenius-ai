@@ -46,17 +46,26 @@ ClipGenius AI automatically analyzes long-form videos (podcasts, talks, gameplay
 ## 🚀 Quick Start
 
 ### 1. Prerequisites
-- Python 3.10+, Node.js 18+, `ffmpeg`
-- Local `whisper-cli` binary and Whisper GGML model (e.g., `backend/models/ggml-tiny.bin`)
+- Python 3.10+, Node.js 18+, `ffmpeg`, `curl`, and `yt-dlp` (for URL imports)
+- Local `whisper-cli` binary (configurable via `WHISPER_CLI`) and Whisper GGML model (e.g., `backend/models/ggml-tiny.bin`, configurable via `WHISPER_MODEL_PATH`)
 
-### 2. Launch the Server
+### 2. Configure & Launch
 ```bash
 cd clipgenius-ai
+cp .env.example .env
 ./start.sh
 ```
-The unified application is served at: **`http://localhost:8000`**
+The unified application is served at: **`http://localhost:8000`** (and Vite dev server at `http://localhost:5173`).
 
-### 2. Access the Interactive API Docs
+### 3. Frontend Development & Production Build
+```bash
+cd frontend
+npm install
+npm run dev     # Start Vite dev server
+npm run build   # Build production bundle to frontend/dist
+```
+
+### 4. Access the Interactive API Docs
 Open your browser at: **`http://localhost:8000/docs`**
 
 ---
